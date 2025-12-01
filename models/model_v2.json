@@ -1,0 +1,8 @@
+{
+  "version": "v2",
+  "description": "Trained from simulated baseline traffic data",
+  "alpha_fairness": 0.5,
+  "min_green": 4.0,
+  "max_green": 10.0,
+  "queue_threshold": 92
+}

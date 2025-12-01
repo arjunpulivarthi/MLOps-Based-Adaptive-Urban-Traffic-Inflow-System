@@ -1,0 +1,3 @@
+model_file,version,expected_avg_queue,expected_avg_wait
+model_v1.json,v1,82.844,165.688
+model_v2.json,v2,79.162,158.324
